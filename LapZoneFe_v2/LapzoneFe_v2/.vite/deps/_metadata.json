@@ -1,0 +1,31 @@
+{
+  "hash": "75173263",
+  "configHash": "c0b69fd8",
+  "lockfileHash": "36111f69",
+  "browserHash": "dda35aca",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "11a423ac",
+      "needsInterop": false
+    },
+    "vue3-apexcharts": {
+      "src": "../../node_modules/vue3-apexcharts/dist/vue3-apexcharts.js",
+      "file": "vue3-apexcharts.js",
+      "fileHash": "f5682ea4",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "954d4592",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-IJV5NOMV": {
+      "file": "chunk-IJV5NOMV.js"
+    }
+  }
+}
